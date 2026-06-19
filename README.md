@@ -124,8 +124,8 @@ Combines CNN inference with forensic techniques (ELA, Optical Flow, Metadata) �
 |:---:|:---|:---|
 | **🥇 Winner** | DevFusion 2.0 — Built *DevCollab* (real-time dev collab platform) | IIT Bombay |
 | **🏅 Top 50 / 10,000+** | Code Slayer Hackathon | NIT Delhi |
-| **🎖️ Finalist** | HackCBS 8.0 | — |
-| **🎖️ Finalist** | Nxtgen Hackathon | — |
+| **🎖️ Finalist** | HackCBS 8.0 | Delhi |
+| **🎖️ Finalist** | Nxtgen Hackathon | Chennai |
 | **⚔️ 500+ Problems** | DSA — LeetCode (C++) | LeetCode |
 
 ---
